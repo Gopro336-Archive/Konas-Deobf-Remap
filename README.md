@@ -1,3 +1,40 @@
+# Konas Deobf Remap — Repository Archive
+
+Historical archive preserving the progression of `Konas-Deobf-Remap` across its original base repository and subsequent community forks, ordered chronologically from the earliest preserved state to the latest revision.
+
+> **Note:** The default `main` branch contains a clean single-commit snapshot of **`v8`** (the latest revision in this archive). The original upstream base and every intermediate fork are preserved with their full, unaltered commit histories in the branches listed below.
+
+---
+
+## Repository Timeline
+
+* **Base — [`fork-base`](../../tree/fork-base)** · *Original Upstream Base (`KuroHere`)*
+  │ Foundational repository from which all subsequent forks in this archive originated.
+  │
+* **Version 1 — [`v1`](../../tree/v1)** · *Revision 01 (`HausemasterIssue`)*
+  │ Earliest preserved fork in the chain.
+  │
+* **Version 2 — [`v2`](../../tree/v2)** · *Revision 02 (`XeonLyfe`)*
+  │ Subsequent fork state in chronological order.
+  │
+* **Version 3 — [`v3`](../../tree/v3)** · *Revision 03 (`QQBiggestFan`)*
+  │ Subsequent fork state in chronological order.
+  │
+* **Version 4 — [`v4`](../../tree/v4)** · *Revision 04 (`TechAle`)*
+  │ Subsequent fork state in chronological order.
+  │
+* **Version 5 — [`v5`](../../tree/v5)** · *Revision 05 (`mr-nv`)*
+  │ Subsequent fork state in chronological order.
+  │
+* **Version 6 — [`v6`](../../tree/v6)** · *Revision 06 (`Zarf-Marf`)*
+  │ Subsequent fork state in chronological order.
+  │
+* **Version 7 — [`v7`](../../tree/v7)** · *Revision 07 (`vi1r`)*
+  │ Subsequent fork state in chronological order.
+  │
+* **Version 8 — [`v8`](../../tree/v8)** · *Revision 08 (`xDd01` — Current `main`)*
+  Latest preserved revision in the timeline, mirrored as the clean snapshot on `main`.
+
 # Konas-Deobf-Remap
 This project doesent really have a purpose anymore now that the real source code has leaked (this is a higher version tho)
 
